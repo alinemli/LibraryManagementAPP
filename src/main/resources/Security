@@ -1,0 +1,8 @@
+ //1-tokeni filtreleyebilmek icin,request'den tokeni almamız gerekiyor
+
+//2-tokeni filtreyelim
+--> AuthTokenFilter
+
+//3-Security token yapısı tanıtma
+
+//4-usercontroller sınıfı tamamlanması ve methodları
